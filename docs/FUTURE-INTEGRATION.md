@@ -1,7 +1,19 @@
 # Future Integration: ternary-lattice
 
+> **Status: aspirational / not yet implemented.** This document describes
+> *proposed* integration directions. The APIs named below — `TernaryLattice`
+> (meet/join semilattice), `LatticeMap`, `LatticeMorphism`, and `no_std`
+> support — **do not exist in the current crate** and are tracked here as
+> design notes only.
+>
+> What the crate actually ships today is the ℤ₃ cryptographic substrate in
+> `src/lib.rs`: `vec_add`, `inner_product`, `mat_vec_mul`, `mat_mul`,
+> `random_vec`, `lwe_sample`, and `hamming_weight` (see the README). It is
+> `std`-dependent and exposes no `meet`/`join`/`LatticeMap`/`LatticeMorphism`
+> types. Treat everything below as a wishlist, not a supported API.
+
 ## Current State
-Provides lattice structures for ternary values {-1, 0, +1}: partial orders, semilattice operations (meet/join), lattice maps (`BTreeMap`-backed), and lattice morphisms. `no_std` compatible, suitable for bare-metal targets.
+The shipped crate provides ℤ₃ arithmetic primitives for ternary values {-1, 0, +1}: vector add, inner product, matrix-vector and matrix-matrix multiply, a seeded PRNG, noiseless LWE sample generation, and Hamming weight (see `src/lib.rs` and the README). It is **not** `no_std`, and does **not** yet provide partial orders, semilattice (meet/join) operations, lattice maps, or lattice morphisms — those are the proposed additions discussed below.
 
 ## Integration Opportunities
 

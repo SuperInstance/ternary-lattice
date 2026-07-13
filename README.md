@@ -156,4 +156,4 @@ This crate implements **η (eta) layer** cryptographic primitives in the γ + η
 
 ## License
 
-Apache-2.0
+MIT (see [LICENSE](LICENSE)).
