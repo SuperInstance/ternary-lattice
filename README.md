@@ -2,6 +2,31 @@
 
 Lattice-based cryptographic primitives over ℤ₃. Implements vector addition, matrix multiplication, inner products, and Learning-With-Errors (LWE) sample generation — all operating in the ternary ring where every element is {-1, 0, +1}.
 
+## Install
+
+```sh
+cargo add ternary-lattice
+```
+
+or in Cargo.toml:
+
+```toml
+[dependencies]
+ternary-lattice = "0.1.3"
+```
+
+Latest release: **0.1.3** — [docs.rs](https://docs.rs/ternary-lattice) · [source](https://github.com/SuperInstance/ternary-lattice) · [CHANGELOG](CHANGELOG.md)
+
+## Version history
+
+| Version | Released | What changed |
+|---|---|---|
+| 0.1.3 | 2026-12-25 | Released 2026-12-25. |
+| 0.1.2 | 2026-12-25 | The crate is licensed under MIT instead of Apache-2.0, matching the rest of the fleet. The public functions carry documentation, and the cra |
+| 0.1.1 | 2026-06-11 | Released 2026-06-11. |
+| 0.1.0 | 2026-06-04 | Released 2026-06-04. |
+
+
 ## Why It Matters
 
 Post-quantum cryptography (PQC) relies heavily on lattice problems — the shortest vector problem (SVP) and learning-with-errors (LWE) are believed hard even for quantum computers (Regev, 2005). Operating these schemes over ℤ₃ offers unique advantages:
