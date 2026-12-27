@@ -1,7 +1,8 @@
 //! # ternary-lattice
 //!
-//! Ternary lattice operations for lightweight cryptography.
-//! Vector add, matrix multiply over Z₃. Post-quantum friendly.
+//! Linear algebra over Z₃ = {-1, 0, +1}: vector add, inner product,
+//! matrix multiply, seeded ternary vectors, and a noiseless
+//! LWE-shaped sample for teaching. Not cryptography — see README.
 //!
 //! ```
 //! use ternary_lattice::{hamming_weight, inner_product, lwe_sample, vec_add};
