@@ -28,6 +28,7 @@
 //! assert_eq!(hamming_weight(&secret), 4);
 //! ```
 
+#![forbid(unsafe_code)]
 /// Addition in ℤ₃ = {-1, 0, +1} (mod 3 in the signed-centred representation).
 fn tadd(a: i8, b: i8) -> i8 {
     debug_assert!(

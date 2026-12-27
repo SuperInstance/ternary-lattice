@@ -1,6 +1,6 @@
 [package]
 name = "ternary-lattice"
-version = "0.1.4"
+version = "0.1.5"
 edition = "2021"
 description = "Linear algebra over Z3 {-1,0,+1}: vector/matrix operations, seeded ternary vectors, and a noiseless LWE-shaped teaching sample. Not cryptography."
 homepage = "https://github.com/SuperInstance/ternary-lattice"
